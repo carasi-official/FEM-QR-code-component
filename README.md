@@ -26,8 +26,8 @@ The Brief: I was provided the QR code image, an index file with the basic copy, 
 
 ### Links
 
-- Solution URL: [https://github.com/carasi-official/FEM-QR-code-component](https://your-solution-url.com)
-- Live Site URL: [https://carasi-official.github.io/FEM-QR-code-component/](https://your-live-site-url.com)
+- Solution URL: [GitHub Repo](https://github.com/carasi-official/FEM-QR-code-component)
+- Live Site URL: [Live on GitHub Pages](https://carasi-official.github.io/FEM-QR-code-component/)
 
 ## My process
 
