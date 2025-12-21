@@ -4,12 +4,12 @@ let arrow = document.querySelector('#arrow');
 
 
 accordionHeader.addEventListener('click', e => {
-    if (accordionContent.style.visibility === 'visible'){
+    if (accordionContent.style.display === 'block'){
         arrow.classList.remove('rotated');
-        accordionContent.style.visibility = 'hidden';
+        accordionContent.style.display = 'none';
     }else{
         arrow.classList.add('rotated');
-        accordionContent.style.visibility = 'visible';
+        accordionContent.style.display = 'block';
     }
 
 })

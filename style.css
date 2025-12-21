@@ -86,7 +86,7 @@ main{
 
 .accordion-content{
     padding: 8px;
-    visibility: hidden;
+    display: none;
 }
 
 #arrow{
