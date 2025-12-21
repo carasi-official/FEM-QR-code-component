@@ -22,7 +22,7 @@ The Brief: I was provided the QR code image, an index file with the basic copy, 
 
 ### Screenshot
 
-![](./images/screenshot.png)
+![](./images/screenshot.PNG)
 
 ### Links
 
